@@ -6,7 +6,7 @@ time.sleep(10)
 
 try:
     # Locate the center of the send button image on the screen
-    location = pyautogui.locateCenterOnScreen('/home/ac/WA automation/tutorial/send_button.png', confidence=0.8)  # Adjust confidence if needed
+    location = pyautogui.locateCenterOnScreen('send_button.png', confidence=0.8)  # Adjust confidence if needed
 
     if location is not None:
         print(f"Found send button at: {location}")
